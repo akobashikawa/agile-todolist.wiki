@@ -1,3 +1,5 @@
+## Sprint 0
+
 - AK: Hola estoy interesado en mejorar mi forma de desarrollar un proyecto de programación. Quisiera que usaramos agile para resolver el problema de crear un todo list. Yo actuaría como el product owner y también como el equipo de desarrollo. Tú actuarías como el scrum master.
 - SM (Scrum Master): Como Product Owner, ¿cuál es el objetivo principal de este Todo List? ¿Qué problema resuelve para el usuario?
 - PO (Product Owner): Quiero una aplicación web simple pero funcional para gestionar tareas y problemas (es decir un resultado cuyas tareas no han sido determinadas). La prioridad es sea fácil de visualizar las próximas tareas y qué tan necesarias son para resolver determinado problema.
@@ -44,9 +46,10 @@
    - Validar la interfaz y flujo de usuario rápidamente.  
    - Ajustar requisitos antes de invertir en infraestructura.  
 
+## Sprint 1
 
 ### **Historias para el Prototipo**  
-#### **Historia 1 (Sprint 1):**  
+#### **Historia 1:**  
 **"Como usuario, quiero agregar un problema y sus tareas asociadas con prioridad, para organizar mi trabajo".**  
 - **Criterios de Aceptación (QA):**  
   - Formulario HTML para ingresar nombre del problema.  
@@ -54,13 +57,13 @@
   - Las tareas se muestran bajo el problema en una lista.  
   - Validación: No se permiten problemas/tareas sin nombre.  
 
-#### **Historia 2 (Sprint 1):**  
+#### **Historia 2:**  
 **"Como usuario, quiero ver las tareas agrupadas por problema y ordenadas por prioridad, para enfocarme en lo crítico".**  
 - **Criterios:**  
   - Las tareas de prioridad "alta" aparecen primero y en rojo.  
   - Cada problema tiene un título destacado (ej: fondo gris).  
 
-### **Tareas Técnicas para el Sprint 1**   
+### **Tareas Técnicas**   
 
 | **Tarea**                              | **Responsable** | **Estimación** |  
 |----------------------------------------|-----------------|----------------|  
