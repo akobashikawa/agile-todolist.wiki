@@ -18,5 +18,5 @@ En la vida real, por diversas razones, puede resultar difícil encontrar el ambi
 
 Me parece que podría apoyarme en AI chats, como DeepSeek, ChatGPT o Copilot, para la interpretación de los diversos roles, la realización de las ceremonias, además de la implementación.
 
-
+[Todo List]
 
