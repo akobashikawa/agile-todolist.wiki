@@ -27,3 +27,51 @@
     - ¿La visualización con rete.js (gráfico de dependencias) es un requisito para el MVP o un valor agregado futuro?
   - Para el Arquitecto:
     - ¿El uso de Socket.IO es para futuras features de colaboración en tiempo real, o es esencial para el MVP?
+
+- PO: Aunque entiendo que el arquitecto tiene un esquema de como podria implementarse la solucion final, por el momento prefiero centrarme en la validación de la solución. Quisiera maquetas html simples que expresen las funcionalidades basicas, sin necesidad de comprometernos con un framework en particular. Sugiero enfocarnos primero en el frontend y postegar el backend hasta tener algo más claro.
+- SM:  
+¡Entendido! Vamos a pivotear hacia un enfoque de **validación temprana** con maquetas HTML/JS simples, posponiendo el stack técnico complejo (Vue3, Express.js) hasta que el flujo de usuario esté claro. Trabajaremos en **prototipos funcionales** para validar la solución con el mínimo esfuerzo técnico.  
+
+**Revisión del Plan**  
+1. **Objetivo Actual:**  
+   - Crear un **prototipo en Vanilla JS/HTML5** que demuestre:  
+     - Agregar problemas y tareas.  
+     - Visualizar prioridades y agrupación por problema.  
+     - Validaciones básicas (campos no vacíos).  
+   - **Sin frameworks, sin backend**: Usar `localStorage` para persistencia temporal.  
+
+2. **Beneficios:**  
+   - Validar la interfaz y flujo de usuario rápidamente.  
+   - Ajustar requisitos antes de invertir en infraestructura.  
+
+
+### **Historias para el Prototipo**  
+#### **Historia 1 (Sprint 1):**  
+**"Como usuario, quiero agregar un problema y sus tareas asociadas con prioridad, para organizar mi trabajo".**  
+- **Criterios de Aceptación (QA):**  
+  - Formulario HTML para ingresar nombre del problema.  
+  - Botón "Agregar Tarea" que muestre campos: texto + selector de prioridad (alta/media/baja).  
+  - Las tareas se muestran bajo el problema en una lista.  
+  - Validación: No se permiten problemas/tareas sin nombre.  
+
+#### **Historia 2 (Sprint 1):**  
+**"Como usuario, quiero ver las tareas agrupadas por problema y ordenadas por prioridad, para enfocarme en lo crítico".**  
+- **Criterios:**  
+  - Las tareas de prioridad "alta" aparecen primero y en rojo.  
+  - Cada problema tiene un título destacado (ej: fondo gris).  
+
+### **Tareas Técnicas para el Sprint 1**   
+
+| **Tarea**                              | **Responsable** | **Estimación** |  
+|----------------------------------------|-----------------|----------------|  
+| Maquetar formulario de problema        | Programador     | 1 hora         |  
+| Implementar lógica para agregar tareas | Programador     | 2 horas        |  
+| Diseñar estilos CSS básicos            | Arquitecto      | 1 hora         |  
+| Validar campos no vacíos               | Tester/QA       | 30 minutos     |  
+
+### **Validación con el PO**  
+- SM:
+Una vez terminado el prototipo, haremos una **revisión de funcionalidad**:  
+1. ¿El flujo de agregar problemas/tareas es intuitivo?  
+2. ¿La visualización de prioridades comunica claramente la urgencia?  
+3. ¿Faltan validaciones críticas?  
